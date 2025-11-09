@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hackerspace Dark-Pattern-Detector</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="header">
+        <span id="extension_name">Dark Pattern Detector</span>
+        <!-- Uncomment if you want dark mode button -->
+        <!-- <button id="dark-mode">Dark Mode</button> -->
+    </div>
+
+    <div class="button-container">
+        <button id="b1">
+            <img src="button_off.svg" id="b_image"> CHECK HERE
+        </button>
+    </div>
+
+    <div class="counter-container" id="categoryShow">
+        <div style="font-size:23px">
+            Total Dark Patterns Found: <span id="count">0</span>
+        </div>
+        <div id="collapsibleCategory">
+            <ul id="categoryList"></ul>
+        </div>
+    </div>
+
+    <div class="foot">
+        <a href="https://en.wikipedia.org/wiki/Dark_pattern" target="_blank" rel="noopener noreferrer" class="github-link">
+            <i class="fa-solid fa-plus"></i>
+            <p>About Dark Patterns</p>
+        </a>
+        <a href="https://github.com/Soujanya-27/Dark-Pattern-Detection" target="_blank" rel="noopener noreferrer" class="github-link" style="text-align:right;">
+            <i class="fa-solid fa-house"></i>
+            <p>About Extension</p>
+        </a>
+    </div>
+
+    <!-- Load popup.js at the end so all elements exist -->
+    <script src="popup.js"></script>
+</body>
+</html>

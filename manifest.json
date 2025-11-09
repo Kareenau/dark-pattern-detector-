@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Dark Pattern Detector",
+  "version": "1.0",
+  "description": "Detects and highlights dark patterns on e-commerce websites.",
+
+  "action": {
+    "default_title": "Highlight Dark Patterns",
+    "default_popup": "popup.html"
+  },
+
+  "icons": {
+    "128": "icon128.png",
+    "48": "icon48.png",
+    "16": "icon16.png"
+  },
+
+  "permissions": ["storage", "activeTab", "scripting"],
+
+  "host_permissions": ["http://*/*", "https://*/*"],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+
+  "web_accessible_resources": [
+    {
+      "resources": ["dataset.txt", "highlighter.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

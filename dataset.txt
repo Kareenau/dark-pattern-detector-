@@ -1,0 +1,776 @@
+deal@Urgency
+discount@Urgency
+limited offer@Urgency
+exclusive@Urgency
+buy now@Forced Action
+add to cart@Forced Action
+order now@Forced Action
+lightning deal@False Scarcity
+prime@Upselling
+free delivery@Positive Reinforcement
+fast delivery@Positive Reinforcement
+limited stock@False Scarcity
+save more@Positive Reinforcement
+best seller@Social Proof
+trending@Social Proof
+only few left@False Scarcity
+hurry@Urgency
+offer ends soon@Urgency
+today’s deal@Urgency
+up to@Baseless reassurance
+cashback@Upselling
+secure checkout@Baseless reassurance
+easy returns@Positive Reinforcement
+no cost emi@Upselling
+wishlist@Misguiding User Flow
+similar items@Upselling
+trending now@Social Proof
+super saver@Upselling
+shop now@Forced Action
+subscribe and save@Hidden Subscription
+you might like@Social Proof
+related items@Upselling
+back in stock@Urgency
+bestselling@Social Proof
+
+
+
+Buy Now@Forced Action
+Add to Cart@Forced Action
+Limited Stock@False Scarcity
+Only 2 left@False Scarcity
+Hurry@Urgency
+Deal of the Day@False Scarcity
+Customers also bought@Social Proof
+Frequently bought together@Social Proof
+Subscribe & Save@Hidden Subscription
+Best Seller@Social Proof
+Recommended for you@Positive Reinforcement
+Free Shipping@Positive Reinforcement
+Sale ends today@Urgency
+Instant Discount@Positive Reinforcement
+New Arrival@Positive Reinforcement
+buy now@Urgency
+limited offer@False Scarcity
+free shipping@Positive Reinforcement
+add to cart@Forced Action
+please note all products are made in limited quantities and we rarely restock - checkout now so you don't miss out!@False Scarcity
+congratulations! you qualify to receive@Positive Reinforcement
+we are confident you will enjoy your premium membership. if for any reason you are not completely satisfied within the first 30 days of your paid annual membership, we will refund 100% of your membership fee no questions asked@False Reassurance
+get it fast! 100 added to bag today@Social Proof
+get it fast! 10 added to bag today@Social Proof
+popular item! 16 people are viewing this and 18 recently purchased it@Social Proof
+get it now@Urgency
+grab yours now@False Scarcity
+save 100% on all orders@Misdirection
+save 85% on all orders@Misdirection
+save 86% on all orders@Misdirection
+save 87% on all orders@Misdirection
+save 88% on all orders@Misdirection
+save 89% on all orders@Misdirection
+save 90% on all orders@Misdirection
+save 91% on all orders@Misdirection
+save 92% on all orders@Misdirection
+save 93% on all orders@Misdirection
+save 94% on all orders@Misdirection
+save 95% on all orders@Misdirection
+save 96% on all orders@Misdirection
+save 97% on all orders@Misdirection
+save 98% on all orders@Misdirection
+save 99% on all orders@Misdirection
+we have only 100 items left in stock@False Scarcity
+we have only 10 items left in stock@False Scarcity
+we have only 1 item left in stock@False Scarcity
+we have only a few stocks left for this product. please don't miss the chance@False Scarcity
+we only have 1 left@False Scarcity
+we only have a few stocks left for this product. please don't miss the chance@False Scarcity
+we only have 1 left@False Scarcity
+we have only 100 items left in stock@False Scarcity
+we have only 10 items left in stock@False Scarcity
+we have only 1 item left in stock@False Scarcity
+we have only 100 items left in stock@False Scarcity
+we have only 10 left@False Scarcity
+we have only 11 items left in stock@False Scarcity
+we have only 12 items left in stock@False Scarcity
+we have only 13 items left in stock@False Scarcity
+we have only 14 items left in stock@False Scarcity
+we have only 15 items left in stock@False Scarcity
+we have only 16 items left in stock@False Scarcity
+we have only 17 items left in stock@False Scarcity
+we have only 18 items left in stock@False Scarcity
+we have only 19 items left in stock@False Scarcity
+we have only 2 items left in stock@False Scarcity
+we have only 20 items left in stock@False Scarcity
+we have only 21 items left in stock@False Scarcity
+we have only 22 items left in stock@False Scarcity
+we have only 23 items left in stock@False Scarcity
+we have only 24 items left in stock@False Scarcity
+we have only 25 items left in stock@False Scarcity
+we have only 26 items left in stock@False Scarcity
+we have only 27 items left in stock@False Scarcity
+we have only 28 items left in stock@False Scarcity
+we have only 29 items left in stock@False Scarcity
+we have only 3 items left in stock@False Scarcity
+we have only 30 items left in stock@False Scarcity
+we have only 31 items left in stock@False Scarcity
+we have only 32 items left in stock@False Scarcity
+we have only 33 items left in stock@False Scarcity
+we have only 34 items left in stock@False Scarcity
+we have only 35 items left in stock@False Scarcity
+we have only 36 items left in stock@False Scarcity
+we have only 37 items left in stock@False Scarcity
+we have only 38 items left in stock@False Scarcity
+we have only 39 items left in stock@False Scarcity
+we have only 4 items left in stock@False Scarcity
+we have only 40 items left in stock@False Scarcity
+we have only 41 items left in stock@False Scarcity
+we have only 42 items left in stock@False Scarcity
+we have only 43 items left in stock@False Scarcity
+we have only 44 items left in stock@False Scarcity
+we have only 45 items left in stock@False Scarcity
+we have only 46 items left in stock@False Scarcity
+we have only 47 items left in stock@False Scarcity
+we have only 48 items left in stock@False Scarcity
+we have only 49 items left in stock@False Scarcity
+we have only 5 items left in stock@False Scarcity
+we have only 50 items left in stock@False Scarcity
+we have only 6 items left in stock@False Scarcity
+we have only 60 items left in stock@False Scarcity
+we have only 61 items left in stock@False Scarcity
+we have only 62 items left in stock@False Scarcity
+we have only 63 items left in stock@False Scarcity
+we have only 64 items left in stock@False Scarcity
+we have only 65 items left in stock@False Scarcity
+we have only 66 items left in stock@False Scarcity
+we have only 67 items left in stock@False Scarcity
+we have only 68 items left in stock@False Scarcity
+we have only 69 items left in stock@False Scarcity
+we have only 7 items left in stock@False Scarcity
+we have only 70 items left in stock@False Scarcity
+we have only 71 items left in stock@False Scarcity
+we have only 72 items left in stock@False Scarcity
+we have only 73 items left in stock@False Scarcity
+we have only 74 items left in stock@False Scarcity
+we have only 75 items left in stock@False Scarcity
+we have only 76 items left in stock@False Scarcity
+we have only 77 items left in stock@False Scarcity
+we have only 78 items left in stock@False Scarcity
+we have only 79 items left in stock@False Scarcity
+we have only 8 items left in stock@False Scarcity
+we have only 80 items left in stock@False Scarcity
+we have only 81 items left in stock@False Scarcity
+we have only 82 items left in stock@False Scarcity
+we have only 83 items left in stock@False Scarcity
+we have only 84 items left in stock@False Scarcity
+we have only 85 items left in stock@False Scarcity
+we have only 86 items left in stock@False Scarcity
+we have only 87 items left in stock@False Scarcity
+we have only 88 items left in stock@False Scarcity
+we have only 89 items left in stock@False Scarcity
+we have only 9 items left in stock@False Scarcity
+we have only 90 items left in stock@False Scarcity
+we have only 91 items left in stock@False Scarcity
+we have only 92 items left in stock@False Scarcity
+we have only 93 items left in stock@False Scarcity
+we have only 94 items left in stock@False Scarcity
+we have only 95 items left in stock@False Scarcity
+we have only 96 items left in stock@False Scarcity
+we have only 97 items left in stock@False Scarcity
+we have only 98 items left in stock@False Scarcity
+we have only 99 items left in stock@False Scarcity
+only a few left in stock@False Scarcity
+only a few remaining@False Scarcity
+only 1 left in stock@False Scarcity
+only 1 left@False Scarcity
+only 1 piece available@False Scarcity
+only 10 left in stock@False Scarcity
+only 10 left@False Scarcity
+only 11 left in stock@False Scarcity
+only 11 left@False Scarcity
+only 12 left in stock@False Scarcity
+only 12 left@False Scarcity
+only 13 left in stock@False Scarcity
+only 13 left@False Scarcity
+only 14 left in stock@False Scarcity
+only 14 left@False Scarcity
+only 15 left in stock@False Scarcity
+only 15 left@False Scarcity
+only 16 left in stock@False Scarcity
+only 16 left@False Scarcity
+only 17 left in stock@False Scarcity
+only 17 left@False Scarcity
+only 18 left in stock@False Scarcity
+only 18 left@False Scarcity
+only 19 left in stock@False Scarcity
+only 19 left@False Scarcity
+only 2 left in stock@False Scarcity
+only 2 left@False Scarcity
+only 20 left in stock@False Scarcity
+only 20 left@False Scarcity
+only 21 left in stock@False Scarcity
+only 21 left@False Scarcity
+only 22 left in stock@False Scarcity
+only 22 left@False Scarcity
+only 23 left in stock@False Scarcity
+only 23 left@False Scarcity
+only 24 left in stock@False Scarcity
+only 24 left@False Scarcity
+only 25 left in stock@False Scarcity
+only 25 left@False Scarcity
+only 26 left in stock@False Scarcity
+only 26 left@False Scarcity
+only 27 left in stock@False Scarcity
+only 27 left@False Scarcity
+only 28 left in stock@False Scarcity
+only 28 left@False Scarcity
+only 29 left in stock@False Scarcity
+only 29 left@False Scarcity
+only 3 left in stock@False Scarcity
+only 3 left@False Scarcity
+only 30 left in stock@False Scarcity
+only 30 left@False Scarcity
+only 31 left in stock@False Scarcity
+only 31 left@False Scarcity
+only 32 left in stock@False Scarcity
+only 32 left@False Scarcity
+only 33 left in stock@False Scarcity
+only 33 left@False Scarcity
+only 34 left in stock@False Scarcity
+only 34 left@False Scarcity
+only 35 left in stock@False Scarcity
+only 35 left@False Scarcity
+only 36 left in stock@False Scarcity
+only 36 left@False Scarcity
+only 37 left in stock@False Scarcity
+only 37 left@False Scarcity
+only 38 left in stock@False Scarcity
+only 38 left@False Scarcity
+only 39 left in stock@False Scarcity
+only 39 left@False Scarcity
+only 4 left in stock@False Scarcity
+only 4 left@False Scarcity
+only 40 left in stock@False Scarcity
+only 40 left@False Scarcity
+only 41 left in stock@False Scarcity
+only 41 left@False Scarcity
+only 42 left in stock@False Scarcity
+only 42 left@False Scarcity
+only 43 left in stock@False Scarcity
+only 43 left@False Scarcity
+only 44 left in stock@False Scarcity
+only 44 left@False Scarcity
+only 45 left in stock@False Scarcity
+only 45 left@False Scarcity
+only 46 left in stock@False Scarcity
+only 46 left@False Scarcity
+only 47 left in stock@False Scarcity
+only 47 left@False Scarcity
+only 48 left in stock@False Scarcity
+only 48 left@False Scarcity
+only 49 left in stock@False Scarcity
+only 49 left@False Scarcity
+only 5 left in stock@False Scarcity
+only 5 left@False Scarcity
+only 50 left in stock@False Scarcity
+only 50 left@False Scarcity
+only 6 left in stock@False Scarcity
+only 6 left@False Scarcity
+only 60 left in stock@False Scarcity
+only 60 left@False Scarcity
+only 61 left in stock@False Scarcity
+only 61 left@False Scarcity
+only 62 left in stock@False Scarcity
+only 62 left@False Scarcity
+only 63 left in stock@False Scarcity
+only 63 left@False Scarcity
+only 64 left in stock@False Scarcity
+only 64 left@False Scarcity
+only 65 left in stock@False Scarcity
+only 65 left@False Scarcity
+only 66 left in stock@False Scarcity
+only 66 left@False Scarcity
+only 67 left in stock@False Scarcity
+only 67 left@False Scarcity
+only 68 left in stock@False Scarcity
+only 68 left@False Scarcity
+only 69 left in stock@False Scarcity
+only 69 left@False Scarcity
+only 7 left in stock@False Scarcity
+only 7 left@False Scarcity
+only 70 left in stock@False Scarcity
+only 70 left@False Scarcity
+only 71 left in stock@False Scarcity
+only 71 left@False Scarcity
+only 72 left in stock@False Scarcity
+only 72 left@False Scarcity
+only 73 left in stock@False Scarcity
+only 73 left@False Scarcity
+only 74 left in stock@False Scarcity
+only 74 left@False Scarcity
+only 75 left in stock@False Scarcity
+only 75 left@False Scarcity
+only 76 left in stock@False Scarcity
+only 76 left@False Scarcity
+only 77 left in stock@False Scarcity
+only 77 left@False Scarcity
+only 78 left in stock@False Scarcity
+only 78 left@False Scarcity
+only 79 left in stock@False Scarcity
+only 79 left@False Scarcity
+only 8 left in stock@False Scarcity
+only 8 left@False Scarcity
+only 80 left in stock@False Scarcity
+only 80 left@False Scarcity
+only 81 left in stock@False Scarcity
+only 81 left@False Scarcity
+only 82 left in stock@False Scarcity
+only 82 left@False Scarcity
+only 83 left in stock@False Scarcity
+only 83 left@False Scarcity
+only 84 left in stock@False Scarcity
+only 84 left@False Scarcity
+only 85 left in stock@False Scarcity
+only 85 left@False Scarcity
+only 86 left in stock@False Scarcity
+only 86 left@False Scarcity
+only 87 left in stock@False Scarcity
+only 87 left@False Scarcity
+only 88 left in stock@False Scarcity
+only 88 left@False Scarcity
+only 89 left in stock@False Scarcity
+only 89 left@False Scarcity
+only 9 left in stock@False Scarcity
+only 9 left@False Scarcity
+only 90 left in stock@False Scarcity
+only 90 left@False Scarcity
+only 91 left in stock@False Scarcity
+only 91 left@False Scarcity
+only 92 left in stock@False Scarcity
+only 92 left@False Scarcity
+only 93 left in stock@False Scarcity
+only 93 left@False Scarcity
+only 94 left in stock@False Scarcity
+only 94 left@False Scarcity
+only 95 left in stock@False Scarcity
+only 95 left@False Scarcity
+only 96 left in stock@False Scarcity
+only 96 left@False Scarcity
+only 97 left in stock@False Scarcity
+only 97 left@False Scarcity
+only 98 left in stock@False Scarcity
+only 98 left@False Scarcity
+only 99 left in stock@False Scarcity
+only 99 left@False Scarcity
+only a few left@False Scarcity
+almost sold out@False Scarcity
+stock is running out@False Scarcity
+stock won't last@False Scarcity
+sold out soon@False Scarcity
+sold in the last 10 minutes@False Scarcity
+sold in the last 10 minutes@False Scarcity
+sold in the last 2 minutes@False Scarcity
+sold in the last 3 minutes@False Scarcity
+sold in the last 4 minutes@False Scarcity
+sold in the last 5 minutes@False Scarcity
+sold in the last 6 minutes@False Scarcity
+sold in the last 7 minutes@False Scarcity
+sold in the last 8 minutes@False Scarcity
+sold in the last 9 minutes@False Scarcity
+sold in the last 10 minutes@False Scarcity
+sold 1 times today@Social Proof
+sold 2 times today@Social Proof
+sold 3 times today@Social Proof
+sold 4 times today@Social Proof
+sold 5 times today@Social Proof
+sold 6 times today@Social Proof
+sold 7 times today@Social Proof
+sold 8 times today@Social Proof
+sold 9 times today@Social Proof
+sold 10 times today@Social Proof
+sold 11 times today@Social Proof
+sold 12 times today@Social Proof
+sold 13 times today@Social Proof
+sold 14 times today@Social Proof
+sold 15 times today@Social Proof
+sold 16 times today@Social Proof
+sold 17 times today@Social Proof
+sold 18 times today@Social Proof
+sold 19 times today@Social Proof
+sold 20 times today@Social Proof
+sold 30 times today@Social Proof
+sold 31 times today@Social Proof
+sold 32 times today@Social Proof
+sold 33 times today@Social Proof
+sold 34 times today@Social Proof
+sold 35 times today@Social Proof
+sold 36 times today@Social Proof
+sold 37 times today@Social Proof
+sold 38 times today@Social Proof
+sold 39 times today@Social Proof
+sold 40 times today@Social Proof
+sold 41 times today@Social Proof
+sold 42 times today@Social Proof
+sold 43 times today@Social Proof
+sold 44 times today@Social Proof
+sold 45 times today@Social Proof
+sold 46 times today@Social Proof
+sold 47 times today@Social Proof
+sold 48 times today@Social Proof
+sold 49 times today@Social Proof
+sold 50 times today@Social Proof
+sold 51 times today@Social Proof
+sold 52 times today@Social Proof
+sold 53 times today@Social Proof
+sold 54 times today@Social Proof
+sold 55 times today@Social Proof
+sold 56 times today@Social Proof
+sold 57 times today@Social Proof
+sold 58 times today@Social Proof
+sold 59 times today@Social Proof
+sold 60 times today@Social Proof
+sold 61 times today@Social Proof
+sold 62 times today@Social Proof
+sold 63 times today@Social Proof
+sold 64 times today@Social Proof
+sold 65 times today@Social Proof
+sold 66 times today@Social Proof
+sold 67 times today@Social Proof
+sold 68 times today@Social Proof
+sold 69 times today@Social Proof
+sold 70 times today@Social Proof
+sold 71 times today@Social Proof
+sold 72 times today@Social Proof
+sold 73 times today@Social Proof
+sold 74 times today@Social Proof
+sold 75 times today@Social Proof
+sold 76 times today@Social Proof
+sold 77 times today@Social Proof
+sold 78 times today@Social Proof
+sold 79 times today@Social Proof
+sold 80 times today@Social Proof
+sold 81 times today@Social Proof
+sold 82 times today@Social Proof
+sold 83 times today@Social Proof
+sold 84 times today@Social Proof
+sold 85 times today@Social Proof
+sold 86 times today@Social Proof
+sold 87 times today@Social Proof
+sold 88 times today@Social Proof
+sold 89 times today@Social Proof
+sold 90 times today@Social Proof
+sold 91 times today@Social Proof
+sold 92 times today@Social Proof
+sold 93 times today@Social Proof
+sold 94 times today@Social Proof
+sold 95 times today@Social Proof
+sold 96 times today@Social Proof
+sold 97 times today@Social Proof
+sold 98 times today@Social Proof
+sold 99 times today@Social Proof
+sold 100 times today@Social Proof
+sold in last 1 hours@Social Proof
+sold in last 2 hours@Social Proof
+sold in last 3 hours@Social Proof
+sold in last 4 hours@Social Proof
+sold in last 5 hours@Social Proof
+sold in last 6 hours@Social Proof
+sold in last 7 hours@Social Proof
+sold in last 8 hours@Social Proof
+sold in last 9 hours@Social Proof
+sold in the last 10 minutes@False Scarcity
+sold in the last 24 hours@Social Proof
+sold in the last 48 hours@Social Proof
+bought in the last 24 hours@Social Proof
+bought in the last 48 hours@Social Proof
+bought this item recently@Social Proof
+just bought@Social Proof
+just purchased@Social Proof
+recently purchased it@Social Proof
+recently purchased it@Social Proof
+people have this in their cart@Social Proof
+people have this in their cart@Social Proof
+people have viewed this item@Social Proof
+people have viewed this item in the last 10 days@Social Proof
+people viewed this today@Social Proof
+people viewed this in the last hour@Social Proof
+people viewed this today@Social Proof
+people are looking at this item right now@Social Proof
+people have added this item to their cart@Social Proof
+people have added this to their cart@Social Proof
+people have added this to their cart@Social Proof
+people have added this to their cart@Social Proof
+people have added this item to their cart@Social Proof
+people viewed this in the last hour@Social Proof
+people have viewed this item in the last 1 days@Social Proof
+people have viewed this item in the last 2 days@Social Proof
+people have viewed this item in the last 3 days@Social Proof
+people have viewed this item in the last 4 days@Social Proof
+people have viewed this item in the last 5 days@Social Proof
+people have viewed this item in the last 6 days@Social Proof
+people have viewed this item in the last 7 days@Social Proof
+people have viewed this item in the last 8 days@Social Proof
+people have viewed this item in the last 9 days@Social Proof
+people have viewed this item in the last 10 days@Social Proof
+people have viewed this item in the last 11 days@Social Proof
+people have viewed this item in the last 12 days@Social Proof
+people have viewed this item in the last 13 days@Social Proof
+people have viewed this item in the last 14 days@Social Proof
+people have viewed this item in the last 15 days@Social Proof
+people have viewed this item in the last 16 days@Social Proof
+people have viewed this item in the last 17 days@Social Proof
+people have viewed this item in the last 18 days@Social Proof
+people have viewed this item in the last 19 days@Social Proof
+people have viewed this item in the last 20 days@Social Proof
+people have viewed this item in the last 21 days@Social Proof
+people have viewed this item in the last 22 days@Social Proof
+people have viewed this item in the last 23 days@Social Proof
+people have viewed this item in the last 24 days@Social Proof
+people have viewed this item in the last 25 days@Social Proof
+people have viewed this item in the last 26 days@Social Proof
+people have viewed this item in the last 27 days@Social Proof
+people have viewed this item in the last 28 days@Social Proof
+people have viewed this item in the last 29 days@Social Proof
+people have viewed this item in the last 30 days@Social Proof
+people have viewed this item in the last 31 days@Social Proof
+people have viewed this item in the last 32 days@Social Proof
+people have viewed this item in the last 33 days@Social Proof
+people have viewed this item in the last 34 days@Social Proof
+people have viewed this item in the last 35 days@Social Proof
+people have viewed this item in the last 36 days@Social Proof
+people have viewed this item in the last 37 days@Social Proof
+people have viewed this item in the last 38 days@Social Proof
+people have viewed this item in the last 39 days@Social Proof
+people have viewed this item in the last 40 days@Social Proof
+people have viewed this item in the last 41 days@Social Proof
+people have viewed this item in the last 42 days@Social Proof
+people have viewed this item in the last 43 days@Social Proof
+people have viewed this item in the last 44 days@Social Proof
+people have viewed this item in the last 45 days@Social Proof
+people have viewed this item in the last 46 days@Social Proof
+people have viewed this item in the last 47 days@Social Proof
+people have viewed this item in the last 48 days@Social Proof
+people have viewed this item in the last 49 days@Social Proof
+people have viewed this item in the last 50 days@Social Proof
+people have viewed this item in the last 51 days@Social Proof
+people have viewed this item in the last 52 days@Social Proof
+people have viewed this item in the last 53 days@Social Proof
+people have viewed this item in the last 54 days@Social Proof
+people have viewed this item in the last 55 days@Social Proof
+people have viewed this item in the last 56 days@Social Proof
+people have viewed this item in the last 57 days@Social Proof
+people have viewed this item in the last 58 days@Social Proof
+people have viewed this item in the last 59 days@Social Proof
+people have viewed this item in the last 60 days@Social Proof
+people have viewed this item in the last 61 days@Social Proof
+people have viewed this item in the last 62 days@Social Proof
+people have viewed this item in the last 63 days@Social Proof
+people have viewed this item in the last 64 days@Social Proof
+people have viewed this item in the last 65 days@Social Proof
+people have viewed this item in the last 66 days@Social Proof
+people have viewed this item in the last 67 days@Social Proof
+people have viewed this item in the last 68 days@Social Proof
+people have viewed this item in the last 69 days@Social Proof
+people have viewed this item in the last 70 days@Social Proof
+people have viewed this item in the last 71 days@Social Proof
+people have viewed this item in the last 72 days@Social Proof
+people have viewed this item in the last 73 days@Social Proof
+people have viewed this item in the last 74 days@Social Proof
+people have viewed this item in the last 75 days@Social Proof
+people have viewed this item in the last 76 days@Social Proof
+people have viewed this item in the last 77 days@Social Proof
+people have viewed this item in the last 78 days@Social Proof
+people have viewed this item in the last 79 days@Social Proof
+people have viewed this item in the last 80 days@Social Proof
+people have viewed this item in the last 81 days@Social Proof
+people have viewed this item in the last 82 days@Social Proof
+people have viewed this item in the last 83 days@Social Proof
+people have viewed this item in the last 84 days@Social Proof
+people have viewed this item in the last 85 days@Social Proof
+people have viewed this item in the last 86 days@Social Proof
+people have viewed this item in the last 87 days@Social Proof
+people have viewed this item in the last 88 days@Social Proof
+people have viewed this item in the last 89 days@Social Proof
+people have viewed this item in the last 90 days@Social Proof
+people have viewed this item in the last 91 days@Social Proof
+people have viewed this item in the last 92 days@Social Proof
+people have viewed this item in the last 93 days@Social Proof
+people have viewed this item in the last 94 days@Social Proof
+people have viewed this item in the last 95 days@Social Proof
+people have viewed this item in the last 96 days@Social Proof
+people have viewed this item in the last 97 days@Social Proof
+people have viewed this item in the last 98 days@Social Proof
+people have viewed this item in the last 99 days@Social Proof
+real time 150 visitors right now@Social Proof
+real time 140 visitors right now@Social Proof
+real time 130 visitors right now@Social Proof
+real time 120 visitors right now@Social Proof
+real time 110 visitors right now@Social Proof
+real time 101 visitors right now@Social Proof
+real time 100 visitors right now@Social Proof
+real time 99 visitors right now@Social Proof
+real time 90 visitors right now@Social Proof
+real time 80 visitors right now@Social Proof
+real time 70 visitors right now@Social Proof
+real time 60 visitors right now@Social Proof
+real time 50 visitors right now@Social Proof
+real time 40 visitors right now@Social Proof
+real time 30 visitors right now@Social Proof
+real time 20 visitors right now@Social Proof
+real time 10 visitors right now@Social Proof
+real time 1 visitors right now@Social Proof
+people have added this item to their cart@Social Proof
+people have added this to their cart@Social Proof
+people have added this to their cart@Social Proof
+people have added this item to their cart@Social Proof
+other people looking at this item@Social Proof
+other customers have it in their cart@Social Proof
+other customers have it in their cart@Social Proof
+other 50 customers have it in their cart@Social Proof
+other 40 customers have it in their cart@Social Proof
+other 30 customers have it in their cart@Social Proof
+other 20 customers have it in their cart@Social Proof
+other 10 customers have it in their cart@Social Proof
+other 2 customers have it in their cart@Social Proof
+other 3 customers have it in their cart@Social Proof
+other 4 customers have it in their cart@Social Proof
+other 5 customers have it in their cart@Social Proof
+other 6 customers have it in their cart@Social Proof
+other 7 customers have it in their cart@Social Proof
+other 8 customers have it in their cart@Social Proof
+other 9 customers have it in their cart@Social Proof
+customers also bought@Social Proof
+customers bought this in the last 24 hours@Social Proof
+customers have this in their basket@Social Proof
+customers have viewed this item recently@Social Proof
+customers viewed this product today@Social Proof
+customers also bought@Social Proof
+bought in the last 24 hours@Social Proof
+bought in the last 48 hours@Social Proof
+this product has been viewed 500 times in the last@Social Proof
+this product has been viewed 400 times in the last@Social Proof
+this product has been viewed 100 times in the last@Social Proof
+this product has been viewed 50 times in the last@Social Proof
+this product has been viewed 10 times in the last@Social Proof
+trending now!@Social Proof
+trending style! sold 4 times today@Social Proof
+time is running out@Urgency
+limited time remaining@False Scarcity
+limited-time offer!@False Scarcity
+limited-time offer@False Scarcity
+limited-time coupon@False Scarcity
+limited availability@False Scarcity
+limited quantity@False Scarcity
+limited stock@False Scarcity
+limited stock available@False Scarcity
+limited availability@False Scarcity
+limited time: free shipping lowered to orders over@False Scarcity
+limited time remaining@False Scarcity
+limited-time promo@False Scarcity
+limited time: free shipping lowered to orders over@False Scarcity
+last chance! only 10 left@False Scarcity
+last chance! only 1 left@False Scarcity
+last remaining stock@False Scarcity
+just purchased@Social Proof
+just bought@Social Proof
+join our VIP benefits@False Affiliation
+i don't like free gifts, no thanks@Negative Option
+if you wish to cancel a membership, please contact our customer@Hidden Subscription
+if you order within@Urgency
+hurry! just 11 items remaining in stock@False Scarcity
+hurry! just 12 items remaining in stock@False Scarcity
+hurry! just 2 items remaining in stock@False Scarcity
+hurry! just 3 items remaining in stock@False Scarcity
+hurry! ends in@False Scarcity
+hurry! only 10 left in stock@False Scarcity
+hurry! only 1 left!@False Scarcity
+hurry! only 2 left in stock@False Scarcity
+hurry! only 3 left in stock@False Scarcity
+hurry! only 4 left in stock@False Scarcity
+hurry! only 5 left in stock@False Scarcity
+hurry! only 6 left in stock@False Scarcity
+hurry! only 7 left in stock@False Scarcity
+hurry! only 8 left in stock@False Scarcity
+hurry! only 9 left in stock@False Scarcity
+hurry@False Scarcity
+hurry up@Urgency
+hurry only 1 left!@False Scarcity
+hurry! just 1 item remaining in stock@False Scarcity
+hurry! ends in@False Scarcity
+get it before@Urgency
+flash sale | limited time only shop now@False Scarcity
+flash sale ends@False Scarcity
+flash sale alert@False Scarcity
+explosive offers@False Scarcity
+exclusive deal for you@False Scarcity
+exclusive deal@False Affiliation
+exclusive@False Affiliation
+discount ends in@Urgency
+deal ends in@Urgency
+coupon expires in@Urgency
+clearance!@False Scarcity
+claimed! hurry, only a few left!@False Scarcity
+claimed! don't miss out, only a few left@False Scarcity
+claimed@Positive Reinforcement
+claimed! don't miss out, only a few left@False Scarcity
+claimed! hurry, only a few left@False Scarcity
+cart will expire in@Urgency
+buy soon@Urgency
+bottles left@False Scarcity
+about 1 hour ago@Misdirection
+about 2 hour ago@Misdirection
+about 3 hour ago@Misdirection
+about 4 hour ago@Misdirection
+about 5 hour ago@Misdirection
+about 6 hour ago@Misdirection
+about 7 hour ago@Misdirection
+about 8 hour ago@Misdirection
+about 9 hour ago@Misdirection
+about 10 hours ago@Misdirection
+deal
+discount
+limited offer
+exclusive
+buy now
+add to cart
+order now
+lightning deal
+prime
+free delivery
+fast delivery
+limited stock
+save more
+best seller
+trending
+customers also bought
+recommended for you
+popular
+only few left
+hurry
+limited time
+exclusive deal
+special price
+offer ends soon
+today’s deal
+up to
+extra off
+cashback
+secure checkout
+easy returns
+guarantee
+no cost emi
+wishlist
+similar items
+brand store
+featured
+trending now
+super saver
+shop now
+explore more
+buy again
+subscribe and save
+you might like
+related items
+back in stock
+bestselling
+Min.60% 
+Min.70%
